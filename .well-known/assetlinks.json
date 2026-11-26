@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.micentro.streaming",
+      "sha256_cert_fingerprints": [
+        "A5:8F:20:D4:7E:7F:C6:9D:D2:AE:B4:86:44:EC:0D:F4:49:3C:33:DA:74:C6:7A:2A:6F:32:FF:31:12:4A:A6:1A"
+      ]
+    }
+  }
+]
